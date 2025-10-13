@@ -1,0 +1,7 @@
+{
+  "nombre": "Admin",
+  "apellido": "Sistema",
+  "email": "admin@example.com",
+  "password": "admin123",
+  "role": "ADMIN"
+}

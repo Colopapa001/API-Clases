@@ -1,0 +1,6 @@
+{
+  "nombre": "Smartwatch Deportivo",
+  "descripcion": "Smartwatch con GPS, monitor cardíaco, resistente al agua",
+  "precio": 299.99,
+  "categoriasIds": [1, 4]
+}

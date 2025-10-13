@@ -1,0 +1,6 @@
+{
+  "nombre": "Bicicleta Mountain Bike",
+  "descripcion": "Bicicleta de montaña, 21 velocidades, frenos de disco, aluminio",
+  "precio": 599.99,
+  "categoriasIds": [4]
+}

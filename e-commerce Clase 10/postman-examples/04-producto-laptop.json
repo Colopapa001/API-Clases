@@ -1,0 +1,6 @@
+{
+  "nombre": "Laptop Dell XPS 15",
+  "descripcion": "Laptop Dell XPS 15 con procesador Intel Core i7, 16GB RAM, 512GB SSD",
+  "precio": 1299.99,
+  "categoriasIds": [1]
+}

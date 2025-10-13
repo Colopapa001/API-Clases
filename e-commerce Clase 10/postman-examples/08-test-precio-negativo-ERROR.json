@@ -1,0 +1,6 @@
+{
+  "nombre": "Producto con Precio Negativo - ERROR",
+  "descripcion": "Este producto debe generar error 400 - Bad Request",
+  "precio": -100.00,
+  "categoriasIds": []
+}
